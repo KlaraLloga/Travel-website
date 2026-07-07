@@ -1,0 +1,520 @@
+/* =========================
+   GLOBAL STYLE
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17324d;
+  background: #f8f5ef;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.section {
+  padding: 90px 8%;
+}
+
+.section-title {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+.section-title h2 {
+  font-size: 2.4rem;
+  color: #064663;
+  margin-bottom: 12px;
+}
+
+.section-title p {
+  color: #516b7b;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+  height: 76px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: #064663;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-weight: 600;
+  color: #17324d;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #0b8f77;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #064663;
+  cursor: pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  height: 100vh;
+  background: url("../images/albania-hero.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+}
+
+.hero-overlay,
+.page-hero .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 70, 99, 0.78),
+    rgba(11, 143, 119, 0.35)
+  );
+}
+
+.hero-content {
+  position: relative;
+  max-width: 760px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+  margin-bottom: 22px;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 40px;
+  font-weight: 700;
+  transition: 0.3s;
+  cursor: pointer;
+  border: none;
+}
+
+.primary-btn {
+  background: #0b8f77;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #064663;
+  transform: translateY(-3px);
+}
+
+.secondary-btn {
+  background: white;
+  color: #064663;
+}
+
+.secondary-btn:hover {
+  background: #e8ddc9;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   DESTINATION CARDS
+========================= */
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+.card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  height: 210px;
+  object-fit: cover;
+  background: #d6e7e4;
+}
+
+.card-content {
+  padding: 24px;
+}
+
+.card-content h3 {
+  color: #064663;
+  margin-bottom: 10px;
+}
+
+.card-content p {
+  color: #516b7b;
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+.learn-btn {
+  color: #0b8f77;
+  font-weight: 700;
+}
+
+/* =========================
+   WHY CHOOSE US
+========================= */
+
+.why {
+  background: #eef7f4;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.why-box {
+  background: white;
+  padding: 32px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.07);
+}
+
+.why-box h3 {
+  color: #064663;
+  margin-bottom: 12px;
+}
+
+/* =========================
+   CHAT
+========================= */
+
+.chat-section {
+  background: linear-gradient(135deg, #064663, #0b8f77);
+}
+
+.chat-box {
+  max-width: 620px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 26px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+}
+
+.chat-box h2 {
+  color: #064663;
+  margin-bottom: 8px;
+}
+
+.chat-messages {
+  margin: 24px 0;
+  background: #f3f7f6;
+  padding: 18px;
+  border-radius: 18px;
+  min-height: 110px;
+}
+
+.bot-message,
+.user-message {
+  padding: 12px 16px;
+  border-radius: 18px;
+  margin-bottom: 10px;
+  max-width: 85%;
+}
+
+.bot-message {
+  background: #e8ddc9;
+  color: #17324d;
+}
+
+.user-message {
+  background: #0b8f77;
+  color: white;
+  margin-left: auto;
+}
+
+.chat-input {
+  display: flex;
+  gap: 12px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 14px;
+  border: 1px solid #cfd8d6;
+  border-radius: 30px;
+}
+
+.chat-input button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 30px;
+  background: #064663;
+  color: white;
+  cursor: pointer;
+}
+
+/* =========================
+   PAGE HERO
+========================= */
+
+.page-hero {
+  height: 55vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 8%;
+  color: white;
+}
+
+.about-hero {
+  background: url("../images/about-hero.jpg") center/cover no-repeat;
+}
+
+.contact-hero {
+  background: url("../images/contact-hero.jpg") center/cover no-repeat;
+}
+
+.page-hero-content {
+  position: relative;
+  max-width: 760px;
+}
+
+.page-hero h1 {
+  font-size: 3.4rem;
+  margin-bottom: 12px;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-text h2 {
+  font-size: 2.3rem;
+  color: #064663;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  margin-bottom: 16px;
+  color: #516b7b;
+}
+
+.about-stats {
+  display: grid;
+  gap: 22px;
+}
+
+.about-stats div {
+  background: white;
+  padding: 28px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.about-stats h3 {
+  font-size: 2.4rem;
+  color: #0b8f77;
+}
+
+.mission-section {
+  background: #eef7f4;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.mission-card {
+  background: white;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.mission-card h2 {
+  color: #064663;
+  margin-bottom: 14px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+}
+
+.contact-form,
+.contact-info {
+  background: white;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form h2,
+.contact-info h2 {
+  color: #064663;
+  margin-bottom: 22px;
+}
+
+.contact-form label {
+  font-weight: 700;
+  display: block;
+  margin: 14px 0 6px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cfd8d6;
+  border-radius: 14px;
+  font-family: inherit;
+}
+
+.contact-form button {
+  margin-top: 20px;
+}
+
+.form-message {
+  margin-top: 15px;
+  font-weight: 700;
+}
+
+.social-links {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.social-links a {
+  background: #eef7f4;
+  color: #064663;
+  padding: 10px 16px;
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+.map-placeholder {
+  height: 230px;
+  background: #e8ddc9;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #064663;
+  font-weight: 700;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+.animate {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: 0.8s ease;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  background: #064663;
+  color: white;
+  text-align: center;
+  padding: 24px 8%;
+}
